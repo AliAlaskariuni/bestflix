@@ -1,0 +1,40 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BESTFLIX - Sign In</title>
+    <link rel="stylesheet" href="~/css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sign In Form -->
+        <div class="form-container" id="signInForm">
+            <div class="form-box">
+                <h1 class="logo">BESTFLIX</h1>
+                <h2 class="form-title">Sign In</h2>
+
+                <form id="loginForm">
+                    <div class="input-group">
+                        <label for="login-username">Username</label>
+                        <input type="text" id="login-username" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="login-password">Password</label>
+                        <input type="password" id="login-password" required>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Sign In now xyz ertyui</button>
+                </form>
+
+                <p class="switch-text">
+                    Don't have an account? <a asp-action="SignUp">Sign u</a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script src="~/js/login.js"></script>
+</body>
+</html>
